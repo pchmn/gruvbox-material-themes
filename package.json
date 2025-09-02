@@ -1,0 +1,32 @@
+{
+  "name": "gruvbox-material-themes",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pchmn/gruvbox-material-themes"
+  },
+  "displayName": "Gruvbox Material Themes",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "scripts": {
+    "package": "npx vsce package"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Gruvbox Material Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gruvbox-material-dark.json"
+      },
+      {
+        "label": "Gruvbox Material Light",
+        "uiTheme": "vs-light",
+        "path": "./themes/gruvbox-material-light.json"
+      }
+    ]
+  }
+}
